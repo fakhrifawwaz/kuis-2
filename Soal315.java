@@ -102,7 +102,7 @@ public class Soal315 {
             System.out.println("Kursi baris " + baris + " kolom " + kolom + 
                              " berhasil dipesan!");
         } 
-        // jika kursi sudah 'X', tampilkan pesan bahwa kursi sudah terisi
+        // jika kursi sudah 'X', tampilkan pesan kursi terisi
         else {
             System.out.println("Maaf, kursi baris " + baris + " kolom " + kolom + 
                              " sudah terisi!");
@@ -123,7 +123,7 @@ public class Soal315 {
             return;
         }
         
-        // Convert ke index array
+        // ubah ke index array
         int barisIndex = baris - 1;
         int kolomIndex = kolom - 1;
         
@@ -133,7 +133,7 @@ public class Soal315 {
             System.out.println("Pemesanan kursi baris " + baris + " kolom " + kolom + 
                              " berhasil dibatalkan!");
         } 
-        // jika kursi sudah 'O', tampilkan pesan kursi memang kosong
+        // jika kursi sudah 'O', tampilkan pesan kursi kosong
         else {
             System.out.println("Kursi baris " + baris + " kolom " + kolom + 
                              " memang kosong (tidak ada pemesanan)!");
